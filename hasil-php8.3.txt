@@ -1,11 +1,11 @@
 PHPUnit 12.5.38 by Sebastian Bergmann and contributors.
 
-Runtime:       PHP 8.3.36
+Runtime:       PHP 8.3.38
 Configuration: /home/runner/work/pusat-sekolah/pusat-sekolah/phpunit.xml
 
 ................................................................. 65 / 83 ( 78%)
 ..................                                                83 / 83 (100%)
 
-Time: 00:05.056, Memory: 66.50 MB
+Time: 00:03.437, Memory: 71.00 MB
 
 OK (83 tests, 509 assertions)
